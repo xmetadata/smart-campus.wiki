@@ -8,7 +8,7 @@ PaymentType
  * id pay_name amount during
 Payment
  * id payment_type start_time end_time student_id confirm_time status remarks
-# 功能表详解：
+# 字段功能详解：
 PaymentType
  * id：vip类型关联主键
    pay_name：vip描述，为前台直接显示，如 季度会员，价值￥30/month
@@ -24,4 +24,13 @@ Payment
    status：此vip办理结果，因缴费方式及验证方式不同用于统一管理
    remarks：备注
 # VIP功能逻辑：
-Objects
+Objects:
+* 家长：
+   VIP缴费：
+      微信充值
+      门户充值
+   充值结果反馈
+* 学校：
+   校园卡缴费确认
+   接收校园卡充值反馈
+   
